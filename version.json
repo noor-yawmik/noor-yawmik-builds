@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.23",
+  "versionCode": 25,
+  "versionName": "1.0.25",
   "url": "https://raw.githubusercontent.com/noor-yawmik/noor-yawmik-builds/main/noor-yawmik-latest.apk",
-  "sha256": "af3965986c10039055dcb866e3a081a6668400aeb03a44e2852484677d6dee03",
-  "size": 38149038,
-  "notes": "١٫٠٫٢٣: تصليح قاعدة خطوط العرض العالية — فجر/عشاء المدن عالية العرض بقوا مطابقين للموقع (نصف الليل زي adhan-js). مواقيت مصر زي ما هي."
+  "sha256": "60c1b9930938c739ac550ad91c38eb82113477c47f56d3d775967ab1d56bdafe",
+  "size": 38874357,
+  "notes": "١٫٠٫٢٥: صفحة المصحف بقت بخط KFGQPC HAFS (خط مجمع الملك فهد) الافتراضي، والصفحة بتملا عرض الشاشة بخط أكبر، مع اختيار الخط (HAFS / Scheherazade / Noto Naskh) وثلاث درجات لحجم الخط محفوظة في إعدادات الصفحة."
 }
